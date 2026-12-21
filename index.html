@@ -1208,7 +1208,7 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalRecordTitle">
       <div class="modal-header">
         <h2 id="modalRecordTitle">تسجيل نزول جديد</h2>
-        <button class="btn-glass btn-icon" data-close="modalRecord" aria-label="إغلاق">✕</button>
+        <button class="btn-glass btn-icon" data-close="modalRecord" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
 
       <div class="form-group">
@@ -1238,7 +1238,7 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalAddTitle">
       <div class="modal-header">
         <h2 id="modalAddTitle">إضافة شخص للجدول</h2>
-        <button class="btn-glass btn-icon" data-close="modalAddMember" aria-label="إغلاق">✕</button>
+        <button class="btn-glass btn-icon" data-close="modalAddMember" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <div class="form-group">
         <label for="newMemberName">الاسم</label>
@@ -1256,7 +1256,7 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalResetTitle">
       <div class="modal-header">
         <h2 id="modalResetTitle">تصفير العداد والسجل؟</h2>
-        <button class="btn-glass btn-icon" data-close="modalReset" aria-label="إغلاق">✕</button>
+        <button class="btn-glass btn-icon" data-close="modalReset" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
         كل الأرقام وسجل النزلات هيرجعوا لصفر، والدور هيبدأ تاني من أول اسم في الجدول. متأكد؟
@@ -1273,7 +1273,7 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalAdminTitle">
       <div class="modal-header">
         <h2 id="modalAdminTitle">دخول الأدمن</h2>
-        <button class="btn-glass btn-icon" data-close="modalAdminLogin" aria-label="إغلاق">✕</button>
+        <button class="btn-glass btn-icon" data-close="modalAdminLogin" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 12px;">
         الصفحة للعرض فقط لباقي الفريق. سجّل دخولك بحساب الأدمن عشان تفتح أزرار التعديل والحفظ المباشر على Supabase.
@@ -1298,7 +1298,7 @@
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalSyncTitle">
       <div class="modal-header">
         <h2 id="modalSyncTitle">ربط Supabase (تحديث لايف)</h2>
-        <button class="btn-glass btn-icon" data-close="modalSync" aria-label="إغلاق">✕</button>
+        <button class="btn-glass btn-icon" data-close="modalSync" aria-label="إغلاق"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 12px;">
         لما تضيف بيانات مشروع Supabase، أي حد يسجّل نزلة من موبايله هتظهر عند كل الشباب على الجروب في نفس اللحظة.
@@ -1541,7 +1541,7 @@
                 </button>
                 ${!isTurn && !m.absent ? `<button class="act-btn" data-action="set-turn" data-id="${m.id}" title="خلّي الدور عليه">دوره</button>` : ''}
                 <button class="act-btn" data-action="dec" data-id="${m.id}" title="نقص 1">-</button>
-                ${state.members.length > 1 ? `<button class="act-btn" data-action="remove" data-id="${m.id}" title="حذف">✕</button>` : ''}
+                ${state.members.length > 1 ? `<button class="act-btn" data-action="remove" data-id="${m.id}" title="حذف"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>` : ''}
               </div>
             </td>
           </tr>
@@ -2086,6 +2086,17 @@
         } else if (isAdmin) {
           await pushStateToSupabase();
         }
+        setSyncStatus('live', 'متصل لايف • تحديث فوري');
+
+        // Lightweight fallback poll so all teammates stay synced even if WebSockets are blocked
+        if (window._sbPollTimer) clearInterval(window._sbPollTimer);
+        window._sbPollTimer = setInterval(async () => {
+          if (!sbClient || isRemoteApplying) return;
+          try {
+            const { data: d } = await sbClient.from(SB_TABLE).select('state_json').eq('id', SB_ROW_ID).maybeSingle();
+            if (d && d.state_json) applyRemoteState(d.state_json);
+          } catch (e) {}
+        }, 25000);
 
         sbChannel = sbClient
           .channel('orders-state-live')

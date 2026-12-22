@@ -2136,6 +2136,10 @@
     }
 
     let state = loadState();
+    let selectedOrderType = 'mart';
+    let pendingRecReceipt = null;
+    let pendingExpReceipt = null;
+    let currentExpFilter = 'all';
 
     function saveState() {
       try {
@@ -3042,10 +3046,7 @@
 
 
     // ================= OFFICE EXPENSES, RECEIPTS & EXCEL EXPORT =================
-    let selectedOrderType = 'mart';
-    let pendingRecReceipt = null;
-    let pendingExpReceipt = null;
-    let currentExpFilter = 'all';
+
 
     // Order type chips inside Record modal
     document.querySelectorAll('#recTypeGrid .type-chip').forEach(btn => {
